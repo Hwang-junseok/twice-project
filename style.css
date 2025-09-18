@@ -1,0 +1,15 @@
+.Box{border:50px solid red;
+PADDING:50PX;
+WIDTH:200PX;
+margin-bottom: 50px;
+}
+
+.green {
+    border-color: green;
+    /* display: none; */
+    /* visibility: hidden; */
+}
+
+.blue {
+    border-color: blue;
+}
